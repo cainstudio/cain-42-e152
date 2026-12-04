@@ -1,0 +1,133 @@
+{
+ "frozen_at": "2026-11-23T14:57:36Z",
+ "preregistration_hash": "f264191a4d9d6caecb49041e7ee5fe1ed76e47ec9f4c2ea5d784f37c6a6c93cc",
+ "arms": {
+  "A": {
+   "source_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "genome": {
+    "accept_margin": 0.0,
+    "conf_n": 128,
+    "diag_n": 64,
+    "diversity": 0.0,
+    "early_abort": 0.0,
+    "frac_targeted": 0.5,
+    "keep1": 0.375,
+    "keep2": 0.25,
+    "n_prop": 16,
+    "p_gene": 0.35,
+    "preserve_parent": 0,
+    "s1": 24,
+    "s2": 64,
+    "s3": 128,
+    "sigma": 0.16
+   },
+   "library_sha256": null
+  },
+  "B": {
+   "source_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "genome": {
+    "accept_margin": 0.005746,
+    "conf_n": 152,
+    "diag_n": 36,
+    "diversity": 0.049092,
+    "early_abort": 0.008129,
+    "frac_targeted": 0.434615,
+    "keep1": 0.376125,
+    "keep2": 0.214571,
+    "n_prop": 10,
+    "p_gene": 0.506492,
+    "preserve_parent": 0,
+    "s1": 16,
+    "s2": 33,
+    "s3": 119,
+    "sigma": 0.166111
+   },
+   "library_sha256": null
+  },
+  "C": {
+   "source_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "genome": {
+    "accept_margin": 0.039726,
+    "conf_n": 117,
+    "diag_n": 101,
+    "diversity": 0.094223,
+    "early_abort": 0.036432,
+    "frac_targeted": 0.106354,
+    "keep1": 0.397297,
+    "keep2": 0.475093,
+    "n_prop": 10,
+    "p_gene": 0.23658,
+    "preserve_parent": 0,
+    "s1": 51,
+    "s2": 51,
+    "s3": 113,
+    "sigma": 0.109979
+   },
+   "library_sha256": null
+  },
+  "LF_final": {
+   "source_sha256": "c1a5aa5dd02399a3de5fb3655e0015970e82e6f7feb74fe8154495765559e081",
+   "genome": {
+    "accept_margin": 0.0,
+    "conf_n": 128,
+    "diag_n": 64,
+    "diversity": 0.0,
+    "early_abort": 0.0,
+    "frac_targeted": 0.5,
+    "keep1": 0.375,
+    "keep2": 0.25,
+    "n_prop": 16,
+    "p_gene": 0.35,
+    "preserve_parent": 0,
+    "s1": 24,
+    "s2": 64,
+    "s3": 128,
+    "sigma": 0.16
+   },
+   "library_sha256": "00171b0bb7a88268e4d97bdddcec15b8c9141c0320a732a507b4180852242be7"
+  },
+  "LV_final": {
+   "source_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "genome": {
+    "accept_margin": 0.0,
+    "conf_n": 128,
+    "diag_n": 64,
+    "diversity": 0.0,
+    "early_abort": 0.0,
+    "frac_targeted": 0.5,
+    "keep1": 0.375,
+    "keep2": 0.25,
+    "n_prop": 16,
+    "p_gene": 0.35,
+    "preserve_parent": 0,
+    "s1": 24,
+    "s2": 64,
+    "s3": 128,
+    "sigma": 0.16
+   },
+   "library_sha256": "00171b0bb7a88268e4d97bdddcec15b8c9141c0320a732a507b4180852242be7"
+  },
+  "N_final": {
+   "source_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "genome": {
+    "accept_margin": 0.0,
+    "conf_n": 128,
+    "diag_n": 64,
+    "diversity": 0.0,
+    "early_abort": 0.0,
+    "frac_targeted": 0.5,
+    "keep1": 0.375,
+    "keep2": 0.25,
+    "n_prop": 16,
+    "p_gene": 0.35,
+    "preserve_parent": 0,
+    "s1": 24,
+    "s2": 64,
+    "s3": 128,
+    "sigma": 0.16
+   },
+   "library_sha256": null,
+   "identical_to": "A"
+  }
+ }
+}

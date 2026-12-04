@@ -1,0 +1,146 @@
+{
+ "incident": "docs/evolution/E152_INCIDENT_FD_LEAK_2026-11-23.md",
+ "invalidated_at": "2026-11-23T12:26:39Z",
+ "arm_generations": [
+  [
+   "LF",
+   5
+  ],
+  [
+   "LV",
+   4
+  ],
+  [
+   "LV",
+   5
+  ],
+  [
+   "N",
+   4
+  ],
+  [
+   "N",
+   5
+  ]
+ ],
+ "lineage": [
+  {
+   "generation": 5,
+   "arm": "LF",
+   "parent_id": "LF1",
+   "parent_sha256": "c1a5aa5dd02399a3de5fb3655e0015970e82e6f7feb74fe8154495765559e081",
+   "champion": null,
+   "accepted": false,
+   "library_version_used": 0
+  },
+  {
+   "generation": 4,
+   "arm": "LV",
+   "parent_id": "G0",
+   "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "champion": "LV_g4_c16_f8f35424e9",
+   "accepted": false,
+   "library_version_used": 0,
+   "child_sha256": "f8f35424e97a995b9f4bc6daa0812307e3a5479b5e8e2daad304dee3cad325f0",
+   "selection": {
+    "n": 48,
+    "mean_dU": 0.00062,
+    "p_dense": 0.45802481210235524,
+    "a_only": 0,
+    "b_only": 8,
+    "rate_a": 0.0,
+    "rate_b": 0.16666666666666666,
+    "fp_a": 1,
+    "fp_b": 10,
+    "retention": 0.0,
+    "baseline_solved": 8,
+    "research_a": 740,
+    "research_b": 51456
+   },
+   "behaviour_class": "ALGORITHM_CHANGE",
+   "uses_library": false
+  },
+  {
+   "generation": 4,
+   "arm": "N",
+   "parent_id": "G0",
+   "parent_sha256": "2228176bc4a4cc1fd4bb4d2d333d987f909dd96647269f559acffcf5d348371b",
+   "champion": "N_g4_c00_22620dcb0e",
+   "accepted": false,
+   "library_version_used": 0,
+   "child_sha256": "22620dcb0e931a61bd7a2a1d67fd8281596c4333c2302df74bc0083bb775492f",
+   "selection": {
+    "n": 48,
+    "mean_dU": 0.001014,
+    "p_dense": 0.10918483609239354,
+    "a_only": 0,
+    "b_only": 0,
+    "rate_a": 0.0,
+    "rate_b": 0.0,
+    "fp_a": 0,
+    "fp_b": 0,
+    "retention": null,
+    "baseline_solved": 0,
+    "research_a": 1072,
+    "research_b": 1072
+   },
+   "behaviour_class": "ALGORITHM_CHANGE",
+   "uses_library": false
+  }
+ ],
+ "rows": 540,
+ "candidates": 72,
+ "strategy_lineage_removed": [
+  {
+   "generation": 4,
+   "S": {
+    "focus_weights": [
+     0.7559793838212432,
+     0.9922452162334451,
+     2.01392462289539,
+     1.8036859989148564,
+     0.7504773579204262,
+     0.8748421616862323,
+     1.6444001059524962,
+     1.3656215542368912,
+     1.0321663985140064,
+     0.7622943149680528,
+     1.260138796446364,
+     2.4303870324715717
+    ],
+    "style": "balanced",
+    "effort": "medium",
+    "repairs": 2,
+    "library_emphasis": true,
+    "memory": true
+   },
+   "S_prime": {
+    "focus_weights": [
+     0.7559793838212432,
+     0.9922452162334451,
+     2.01392462289539,
+     1.8036859989148564,
+     0.7504773579204262,
+     0.8748421616862323,
+     1.6444001059524962,
+     1.3656215542368912,
+     1.0321663985140064,
+     0.7622943149680528,
+     1.260138796446364,
+     2.4303870324715717
+    ],
+    "style": "conservative",
+    "effort": "medium",
+    "repairs": 2,
+    "library_emphasis": true,
+    "memory": true,
+    "mutated": "style"
+   },
+   "mean_U_S": 0.018217,
+   "mean_U_S_prime": 0.011321,
+   "valid_S": 12,
+   "valid_S_prime": 12,
+   "adopted": false
+  }
+ ]
+}

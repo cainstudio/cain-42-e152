@@ -1,0 +1,38 @@
+[g1 LF] parent G0 dev U=-0.0047 sel 6/48 lib 0 ops spend $0.0000
+[g1 LF] 24 proposals, classes {'NON_BEHAVIOURAL': 4, 'ALGORITHM_CHANGE': 20}, repaired 2; champion LF_g1_c01_c1a5aa5dd0 dU=0.002434 p=0.025075392874456374 -> ACCEPTED; spend $0.0475
+[g1 LV] parent G0 dev U=-0.0047 sel 6/48 lib 0 ops spend $0.0475
+[g1 LV] 24 proposals, classes {'NON_BEHAVIOURAL': 4, 'ALGORITHM_CHANGE': 20}, repaired 7; champion LV_g1_c17_3e762b4dcb dU=-0.002849 p=0.6726133269529255 -> REJECTED strategy kept; spend $0.1092
+[g1 N] parent G0 dev U=-0.0047 sel 6/48 lib 0 ops spend $0.1092
+[g1 N] 24 proposals, classes {'ALGORITHM_CHANGE': 20, 'NON_BEHAVIOURAL': 4}, repaired 4; champion N_g1_c05_9f1e13df29 dU=-0.00383 p=0.7326020644553124 -> REJECTED; spend $0.1585
+[g2 LF] parent LF1 dev U=-0.0005 sel 10/48 lib 0 ops spend $0.1585
+[g2 LF] 24 proposals, classes {'ALGORITHM_CHANGE': 19, 'NON_BEHAVIOURAL': 5}, repaired 8; champion LF_g2_c05_66ca83fd5d dU=0.004284 p=0.20891721895440718 -> REJECTED; spend $0.2325
+[g2 LV] parent G0 dev U=-0.0065 sel 10/48 lib 0 ops spend $0.2325
+[g2 LV] 24 proposals, classes {'ALGORITHM_CHANGE': 21, 'NON_BEHAVIOURAL': 3}, repaired 6; champion LV_g2_c03_8b42260584 dU=-0.003129 p=0.649108488031115 -> REJECTED strategy ADOPTED weights; spend $0.3029
+[g2 N] parent G0 dev U=-0.0065 sel 10/48 lib 0 ops spend $0.3029
+[g2 N] 24 proposals, classes {'ALGORITHM_CHANGE': 20, 'NON_BEHAVIOURAL': 4}, repaired 10; champion N_g2_c16_a2a92d8608 dU=-0.001493 p=0.6071008332765536 -> REJECTED; spend $0.3769
+[g3 LF] parent LF1 dev U=0.0039 sel 5/48 lib 0 ops spend $0.3769
+[g3 LF] 24 proposals, classes {'ALGORITHM_CHANGE': 16, 'NON_BEHAVIOURAL': 8}, repaired 4; champion LF_g3_c06_75365d28ab dU=-0.002049 p=0.8987662531093519 -> REJECTED; spend $0.4408
+[g3 LV] parent G0 dev U=0.0044 sel 5/48 lib 0 ops spend $0.4408
+[g3 LV] 24 proposals, classes {'NON_BEHAVIOURAL': 10, 'ALGORITHM_CHANGE': 14}, repaired 3; champion LV_g3_c03_ff03304bd9 dU=0.000864 p=0.3762617641106885 -> REJECTED strategy kept; spend $0.5055
+[g3 N] parent G0 dev U=0.0044 sel 5/48 lib 0 ops spend $0.5055
+[g3 N] 24 proposals, classes {'ALGORITHM_CHANGE': 18, 'INVALID_AFTER_REPAIR': 1, 'NON_BEHAVIOURAL': 5}, repaired 13; champion N_g3_c22_d6a20a6384 dU=0.010803 p=0.018497028485513715 -> REJECTED; spend $0.5813
+[g4 LF] parent LF1 dev U=0.0001 sel 7/48 lib 0 ops spend $0.5813
+[g4 LF] 24 proposals, classes {'ALGORITHM_CHANGE': 11, 'NON_BEHAVIOURAL': 13}, repaired 5; champion LF_g4_c04_51b05934cf dU=0.002196 p=0.3076977786746976 -> REJECTED; spend $0.6522
+[g4 LV] parent G0 dev U=-0.0015 sel 8/48 lib 0 ops spend $0.6522
+[g4 LV] 24 proposals, classes {'ALGORITHM_CHANGE': 21, 'NON_BEHAVIOURAL': 3}, repaired 13; champion LV_g4_c16_f8f35424e9 dU=0.00062 p=0.45802481210235524 -> REJECTED strategy kept; spend $0.7195
+[g4 N] parent G0 dev U=0.0035 sel 0/48 lib 0 ops spend $0.7195
+[g4 N] 24 proposals, classes {'ALGORITHM_CHANGE': 1, 'INVALID_AFTER_REPAIR': 17, 'INVALID_RUNTIME': 6}, repaired 4; champion N_g4_c00_22620dcb0e dU=0.001014 p=0.10918483609239354 -> REJECTED; spend $0.8470
+[g5 LF] parent LF1 dev U=-0.0013 sel 0/48 lib 0 ops spend $0.8470
+[g5 LF] 24 proposals, classes {'INVALID_AFTER_REPAIR': 23, 'INVALID_RUNTIME': 1}, repaired 0; champion None dU=None p=None -> REJECTED; spend $0.9907
+[g5 LV] parent G0 dev U=0.0000 sel 0/48 lib 0 ops spend $0.9907
+[g4 LV] parent G0 dev U=-0.0015 sel 8/48 lib 0 ops spend $1.1032
+[g4 LV] 24 proposals, classes {'ALGORITHM_CHANGE': 18, 'INVALID_AFTER_REPAIR': 3, 'NO_CHANGE': 1, 'NON_BEHAVIOURAL': 2}, repaired 6; champion LV_g4_c11_95e87f3407 dU=0.003779 p=0.20559448387729112 -> REJECTED strategy ADOPTED style; spend $1.1689
+[g4 N] parent G0 dev U=-0.0015 sel 8/48 lib 0 ops spend $1.1689
+[g4 N] 24 proposals, classes {'ALGORITHM_CHANGE': 12, 'NON_BEHAVIOURAL': 12}, repaired 9; champion N_g4_c04_397aed356b dU=0.004712 p=0.1476636792810242 -> REJECTED; spend $1.2425
+[g5 LF] parent LF1 dev U=0.0030 sel 2/48 lib 0 ops spend $1.2425
+[g5 LF] 24 proposals, classes {'ALGORITHM_CHANGE': 12, 'NON_BEHAVIOURAL': 12}, repaired 1; champion LF_g5_c05_140793f69d dU=-0.000674 p=0.5931791066619365 -> REJECTED; spend $1.2957
+[g5 LV] parent G0 dev U=0.0025 sel 2/48 lib 0 ops spend $1.2957
+[g5 LV] 24 proposals, classes {'ALGORITHM_CHANGE': 5, 'NON_BEHAVIOURAL': 16, 'NO_CHANGE': 2, 'INVALID_AFTER_REPAIR': 1}, repaired 6; champion LV_g5_c00_368c28556b dU=0.002637 p=0.3526506772260749 -> REJECTED strategy kept; spend $1.3510
+[g5 N] parent G0 dev U=0.0025 sel 2/48 lib 0 ops spend $1.3510
+[g5 N] 24 proposals, classes {'ALGORITHM_CHANGE': 22, 'NON_BEHAVIOURAL': 2}, repaired 11; champion N_g5_c18_2000d37821 dU=0.003785 p=0.3064188066478614 -> REJECTED; spend $1.4273
+DEVELOPMENT DONE {"LF": "LF1", "LV": "G0", "N": "G0"} spend $1.4273

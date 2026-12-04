@@ -1,0 +1,7 @@
+{
+ "rows_sha256": "f21fccd46d4e830883fcb56dc2754203125511bd1b887cc5d80404ecf55453e5",
+ "n_rows": 640,
+ "evaluator_pubkey_ed25519": "35412656ccb72eab1907777a2d5f4aef7a069cc9c8c1bb4dcdf695d4d2b455a8",
+ "sealed_at": "2026-11-23T19:56:10Z",
+ "salt_hex_revealed_after_signing": "26cbb3a36785a0ed6526c35ca1c58eb782929925e3ded7adbd1ca3ef8ad1c941"
+}

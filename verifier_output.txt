@@ -1,0 +1,24 @@
+PASS manifest file hashes match disk
+PASS Merkle root recomputes
+PASS manifest signature (Ed25519)
+PASS preregistration hash recomputes
+PASS preregistered before the confirmation salt existed
+PASS arm set (sources + library versions) frozen before the salt
+PASS confirmation rows bound to run and all signed  [2880/2880]
+PASS confirmation salt revealed matches its prior commitment
+PASS confirmation: every run authorized by MCPGate
+PASS replication rows bound to run and all signed  [640/640]
+PASS replication salt revealed matches its prior commitment
+PASS replication: every run authorized by MCPGate
+PASS P1 NOT_TESTABLE because the researchers are identical
+PASS P2 recomputed from signed rows (dense paired t)  [NOT_SUPPORTED dU=-0.004645 p=1]
+PASS P3 recomputed from signed rows (dense paired t)  [SUPPORTED dU=0.004645 p=1.946e-07]
+PASS S5 NOT_TESTABLE because the researchers are identical
+PASS public snapshot cites this preregistration, promotion and status
+PASS lineage: every generation starts from its actual parent; rejected generations keep the parent
+PASS self-improvement memory chains linked and signed
+PASS operator library chains linked and signed (code withheld)  [0 modules]
+PASS model spend within the preregistered cap  [$1.4273 over 751 calls]
+PASS no research-procedure or library source in the public bundle
+
+22/22 checks passed
